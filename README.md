@@ -324,7 +324,7 @@ yarl==1.20.1
     !!!Файл `.env` **не хранится в репозитории**, так как содержит персональные данные (пароли).!!!
     
     1. Создайте файл .env в корне проекта со следующим содержимым:
-           API_KEY_AI="Ключ провайдера ClaudeHub(https://app.claudehub.fun)(российский прокси-шлюз к API Anthropic)"
+           API_KEY_ANTHROPIC="Ключ провайдера ClaudeHub(https://app.claudehub.fun)(российский прокси-шлюз к API Anthropic)"
            POSTGRES_USER="Ваш логин"
            POSTGRES_PASSWORD="Ваш пароль"
            POSTGRES_DB="smart_summarizer"
