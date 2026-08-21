@@ -1,0 +1,4 @@
+API_KEY_ANTHROPIC="Ключ провайдера ClaudeHub(https://app.claudehub.fun)(российский прокси-шлюз к API Anthropic)"
+POSTGRES_USER="Ваш логин"
+POSTGRES_PASSWORD="Ваш пароль"
+POSTGRES_DB="smart_summarizer"
