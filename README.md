@@ -108,9 +108,7 @@ System prompt строго фиксирует JSON-схему ответа. Да
     | ORM | SQLAlchemy 2.0 (асинхронный) |
     | База данных | PostgreSQL 15 |
     | AI / LLM | OpenAI-compatible API (GPT-4 / аналог) |
-    | HTTP-клиент | httpx |
     | Контейнеризация | Docker, Docker Compose |
-    | Шаблонизатор | Jinja2 |
     | Линтер / форматтер | Ruff |
     | Валидация | Pydantic v2 |
 
